@@ -1,5 +1,16 @@
+# Core dependencies (required)
 requests>=2.31.0
 pandas>=2.0.0
 beautifulsoup4>=4.12.0
 PyPDF2>=3.0.0
 lxml>=4.9.0
+
+# Optional dependencies for enhanced functionality
+# Install with: pip install -r requirements.txt
+
+# Better PDF extraction (recommended)
+pdfplumber>=0.9.0
+
+# For sites with bot protection (optional)
+selenium>=4.0.0
+webdriver-manager>=3.8.0
