@@ -1,0 +1,3 @@
+url,type,extracted_text,status,text_length
+www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/infographic/learning-paths.pdf,PDF,Error extracting PDF: 403 Client Error: Forbidden for url: https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/infographic/learning-paths.pdf,Failed,168
+https://www.servicenow.com/standard/resource-center/solution-brief/sb-itsm.html,Webpage,Error extracting webpage: 403 Client Error: Forbidden for url: https://www.servicenow.com/standard/resource-center/solution-brief/sb-itsm.html,Failed,142
